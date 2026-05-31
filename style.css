@@ -1,0 +1,63 @@
+body {
+    backround-color: #f5f5f5;
+    font-family: Arial;
+    padding: 30px;
+}
+ 
+h1 {
+    color: #1a3a5c;
+    text-align: center;
+}
+ 
+input {
+    padding: 8px;
+    width: 85%;
+    font-size: 15px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+}
+ 
+lable {
+    font-weight: bold;
+    font-size: 15px;
+    color: #333;
+    display: block;
+    margin-bottom: 5px;
+}
+ 
+button {
+    background-color: #1a3a5c;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+}
+ 
+button:hover {
+    background-color: green;
+}
+ 
+#resultArea {
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    font-size: 20px;
+    padding: 15px;
+    margin-top: 10px;
+}
+ 
+#studentList li {
+    padding: 5px;
+    border-bottom: 1px solid #eee;
+}
+ 
+.pass {
+    color: green;
+    font-weight: bold;
+}
+ 
+.fail {
+    color: red;
+    font-weight: bold;
+}
