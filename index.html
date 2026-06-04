@@ -1,38 +1,111 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Grades Checker</title>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup Portal</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #E3E0D8;
+        }
+
+        .form-wrapper {
+            width: 350px;
+            padding: 20px;
+            border: 1px solid #000;
+            background-color: #FCF5CF;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"] {
+            width: 100%;
+            padding: 6px;
+            border: 1px solid #000;
+        }
+
+        input.error-border {
+            border-color: red;
+        }
+
+        .error-msg {
+            color: red;
+            font-size: 12px;
+        }
+
+        button {
+            margin-top: 10px;
+            padding: 8px 16px;
+        }
+
+        #successMsg {
+            display: none;
+            color: green;
+            margin-top: 10px;
+        }
+    </style>
 </head>
 <body>
- 
-    <h1>Grades Checker</h1>
-    <p>Enter the student details below and click submit</p>
- 
-    <lable for="studentName">Student Name:</lable>
-    <input type="text" id="studentName" placeholder="Enter name here">
- 
-    <br><br>
- 
-    <lable for="studentMark">Mark (0 - 100):</lable>
-    <input type="Number" id="studentMark" placeholder="Enter mark here">
- 
-    <br><br>
- 
-    <button id="submitBtn">Submit</button>
- 
-    <br><br>
- 
-    <!-- this is where the result will show -->
-    <div id="resultArea" style="padding: 10px;">
-        <p>No result yet</p>
+
+    <div class="form-wrapper">
+
+        <h2>Create Account</h2>
+
+        <form id="signUpForm">
+
+            <!-- username -->
+            <div class="form-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" placeholder="Enter your username">
+                <span class="error-msg" id="usernameError"></span>
+            </div>
+
+            <!-- email -->
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email">
+                <span class="error-msg" id="emailError"></span>
+            </div>
+
+            <!-- password -->
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Min 8 characters">
+                <span class="error-msg" id="passwordError"></span>
+            </div>
+
+            <!-- terms & C -->
+            <div class="form-group">
+                <input type="checkbox" id="terms">
+                <label for="terms" style="display: inline;">I agree to the Terms and Conditions</label>
+                <br>
+                <span class="error-msg" id="termsError"></span>
+            </div>
+
+            <button type="submit">Sign Up</button>
+
+        </form>
+
+        <!-- verification button -->
+        <button id="resendBtn" disabled>Resend Verification (10s)</button>
+
+        <p id="successMsg">Form submitted successfully!</p>
+
     </div>
- 
-    <h2>Submitted Students</h2>
-    <ul id="studentList">
-    </ul>
- 
-<script src="script.js"></script>
- 
+
+    <script src="validation.js"></script>
+    <script src="async.js"></script>
+
 </body>
 </html>
