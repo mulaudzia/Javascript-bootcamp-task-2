@@ -65,3 +65,4 @@ function checkGrade() {
  
 
 submitBtn.addEventListener("click", checkGrade);
+
